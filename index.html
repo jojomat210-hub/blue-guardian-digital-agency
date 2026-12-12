@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#faf7f2">
     <meta name="description" content="Luganda–English translation, graphic design, writing and proofreading by Matovu Joram in Uganda.">
     <title>Blue Guardian Digital Agency</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <script>
       (() => {
         const savedTheme = localStorage.getItem('blue-guardian-theme');
@@ -14,18 +15,13 @@
       })();
     </script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="brand-share.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header shell">
       <a class="brand" href="#home" aria-label="Blue Guardian Digital Agency home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 36" fill="none">
-            <path d="M16 2.5 28 7v9.1c0 8.2-5 13.8-12 17.4C9 29.9 4 24.3 4 16.1V7l12-4.5Z" fill="white"/>
-            <path d="m10.5 17.8 3.5 3.4 7.7-8" stroke="#1e6fe0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        <span class="brand-copy"><strong>Blue Guardian</strong><span>Digital Agency</span></span>
+        <img class="brand-logo" src="logo.svg" alt="Blue Guardian Digital Agency">
       </a>
       <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
         <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
@@ -39,10 +35,16 @@
           <p class="eyebrow"><span class="eyebrow-dot"></span> Freelancer <span class="eyebrow-divider">·</span> Uganda</p>
           <h1 id="hero-title">Matovu Joram<span class="heading-period">.</span></h1>
           <p class="hero-description">Words and visuals that work across languages. I translate between Luganda and English, design graphics, write, and proofread.</p>
-          <a class="button button-primary" href="https://wa.me/256752141135" target="_blank" rel="noopener noreferrer">
-            Message me on WhatsApp
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
-          </a>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://wa.me/256752141135" target="_blank" rel="noopener noreferrer">
+              Message me on WhatsApp
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+            </a>
+            <button class="button button-secondary copy-link" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              Copy website link
+            </button>
+          </div>
           <p class="hero-note">A thoughtful, personal touch for every project.</p>
         </div>
         <div class="hero-art" aria-hidden="true">
@@ -56,7 +58,7 @@
 
       <section class="services section shell" id="services" aria-labelledby="services-title">
         <div class="section-heading">
-          <p class="section-kicker">A little about what I do</p>
+          <p class="section-kicker">Services offered</p>
           <h2 id="services-title">Good work starts<br>with clear communication.</h2>
         </div>
         <div class="service-grid">
@@ -116,8 +118,11 @@
       </section>
     </main>
 
+    <p class="share-status" role="status" aria-live="polite"></p>
+
     <footer class="site-footer shell">
       <a class="footer-brand" href="#home">Blue Guardian Digital Agency</a>
+      <a class="logo-download" href="logo.svg" download="blue-guardian-digital-agency-logo.svg">Download logo</a>
       <p>© Blue Guardian Digital Agency <span>·</span> Matovu Joram</p>
     </footer>
   </body>

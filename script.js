@@ -1,6 +1,9 @@
 const themeToggle = document.querySelector('.theme-toggle');
 const themeLabel = document.querySelector('.theme-label');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
+const copyLinkButton = document.querySelector('.copy-link');
+const shareStatus = document.querySelector('.share-status');
+let shareStatusTimeout;
 
 function setTheme(theme) {
   const isDark = theme === 'dark';
@@ -16,4 +19,26 @@ themeToggle.addEventListener('click', () => {
   const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   localStorage.setItem('blue-guardian-theme', nextTheme);
   setTheme(nextTheme);
+});
+
+copyLinkButton.addEventListener('click', async () => {
+  const shareUrl = new URL(window.location.href);
+  shareUrl.hash = '';
+  shareUrl.search = '';
+
+  try {
+    if (!navigator.clipboard?.writeText) {
+      throw new Error('Clipboard access is unavailable in this browser.');
+    }
+    await navigator.clipboard.writeText(shareUrl.href);
+    shareStatus.textContent = 'Website link copied. It’s ready to share!';
+  } catch {
+    shareStatus.textContent = 'Could not copy the link. Please copy the address from your browser bar.';
+  }
+
+  shareStatus.classList.add('visible');
+  clearTimeout(shareStatusTimeout);
+  shareStatusTimeout = setTimeout(() => {
+    shareStatus.classList.remove('visible');
+  }, 4500);
 });
