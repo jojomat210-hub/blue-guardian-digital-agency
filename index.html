@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf7f2">
+    <meta name="description" content="Luganda–English translation, graphic design, writing and proofreading by Matovu Joram in Uganda.">
+    <title>Blue Guardian Digital Agency</title>
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem('blue-guardian-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = savedTheme || (prefersDark ? 'dark' : 'light');
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header shell">
+      <a class="brand" href="#home" aria-label="Blue Guardian Digital Agency home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 36" fill="none">
+            <path d="M16 2.5 28 7v9.1c0 8.2-5 13.8-12 17.4C9 29.9 4 24.3 4 16.1V7l12-4.5Z" fill="white"/>
+            <path d="m10.5 17.8 3.5 3.4 7.7-8" stroke="#1e6fe0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-copy"><strong>Blue Guardian</strong><span>Digital Agency</span></span>
+      </a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span class="theme-label">Dark mode</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Freelancer <span class="eyebrow-divider">·</span> Uganda</p>
+          <h1 id="hero-title">Matovu Joram<span class="heading-period">.</span></h1>
+          <p class="hero-description">Words and visuals that work across languages. I translate between Luganda and English, design graphics, write, and proofread.</p>
+          <a class="button button-primary" href="https://wa.me/256752141135" target="_blank" rel="noopener noreferrer">
+            Message me on WhatsApp
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+          </a>
+          <p class="hero-note">A thoughtful, personal touch for every project.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-card art-card-back"><span class="art-lines"><i></i><i></i><i></i></span><span class="art-language">Luganda</span></div>
+          <div class="art-card art-card-front"><span class="art-quote">“</span><span class="art-card-label">Words, with care.</span><span class="art-language">English</span></div>
+          <span class="art-sparkle sparkle-one">✳</span><span class="art-sparkle sparkle-two">✦</span>
+        </div>
+      </section>
+
+      <section class="services section shell" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <p class="section-kicker">A little about what I do</p>
+          <h2 id="services-title">Good work starts<br>with clear communication.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">🌍</span>
+            <h3>Luganda–English translation</h3>
+            <p>Accurate, natural translations in both directions that keep your meaning and tone.</p>
+            <span class="card-number">01</span>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">🎨</span>
+            <h3>Graphic design</h3>
+            <p>Logos, posters, flyers and social media graphics made to fit your brand.</p>
+            <span class="card-number">02</span>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">✍️</span>
+            <h3>Writing</h3>
+            <p>Clear, engaging copy for websites, articles, business materials and more.</p>
+            <span class="card-number">03</span>
+          </article>
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">🔍</span>
+            <h3>Proofreading</h3>
+            <p>Careful checking for spelling, grammar and flow.</p>
+            <span class="card-number">04</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="why section shell" aria-labelledby="why-title">
+        <div class="why-intro">
+          <p class="section-kicker">The difference is in the details</p>
+          <h2 id="why-title">Why work<br>with me?</h2>
+          <p>Good collaboration should feel clear, easy and personal.</p>
+        </div>
+        <ul class="why-list">
+          <li><span class="check-icon" aria-hidden="true">✓</span> Native understanding of Luganda and English</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> One person for the words and the design</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Quick replies on WhatsApp</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> Samples available on request</li>
+        </ul>
+      </section>
+
+      <section class="contact section shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact-card">
+          <div class="contact-decoration" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="section-kicker">Have a project in mind?</p>
+          <h2 id="contact-title">Let’s work<br class="mobile-break"> together.</h2>
+          <p class="contact-copy">Tell me what you need and I'll get back to you with a quote.</p>
+          <a class="button button-primary contact-button" href="https://wa.me/256752141135" target="_blank" rel="noopener noreferrer">
+            Chat on WhatsApp
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+          </a>
+          <a class="phone-link" href="tel:+256752141135">+256 752 141 135</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <a class="footer-brand" href="#home">Blue Guardian Digital Agency</a>
+      <p>© Blue Guardian Digital Agency <span>·</span> Matovu Joram</p>
+    </footer>
+  </body>
+</html>
